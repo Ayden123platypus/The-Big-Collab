@@ -1,0 +1,17 @@
+{
+  "id": "thebigcollab",
+  "name": "The Big Collab™",
+  "author": [
+    "Everyone"
+  ],
+  "description": "A collab mod where anybody can submit anything they want to the mod.",
+  "prefix": "tbc",
+  "main_file": "main.lua",
+  "version": "0.0.0",
+  "priority": 0,
+  "badge_colour": "ff0000",
+  "badge_text_colour": "000000",
+  "dependencies": [
+    "Steamodded (>=1.0.0~BETA-0827c)"
+  ]
+}
