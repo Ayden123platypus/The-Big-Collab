@@ -3,7 +3,7 @@ SMODS.Rarity {
     pools = {
         ["Joker"] = true
     },
-    default_weight = 0.1,
+    default_weight = 0.5,
     badge_colour = HEX('6275b0'),
     loc_txt = {
         name = "despicable"
