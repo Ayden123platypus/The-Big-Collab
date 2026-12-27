@@ -44,6 +44,7 @@ if true then
     assert(SMODS.load_file("jokers/cyan.lua"))()
     assert(SMODS.load_file("jokers/green.lua"))()
     assert(SMODS.load_file("jokers/red.lua"))()
+    assert(SMODS.load_file("jokers/aliveassthegargoyleprism.lua"))()
 end
 
 
@@ -71,7 +72,8 @@ SMODS.ObjectType({
         ["j_tbc_thevoreside"] = true,
         ["j_tbc_cyan"] = true,
         ["j_tbc_green"] = true,
-        ["j_tbc_red"] = true
+        ["j_tbc_red"] = true,
+        ["j_tbc_aliveassthegargoyleprism"] = true
     },
 })
 
