@@ -50,6 +50,9 @@ if true then
     assert(SMODS.load_file("jokers/suicide.lua"))()
     assert(SMODS.load_file("jokers/jokest.lua"))()
     assert(SMODS.load_file("jokers/minosprime.lua"))()
+    assert(SMODS.load_file("jokers/stupidkid.lua"))()
+    assert(SMODS.load_file("jokers/mysteriouswind.lua"))()
+    assert(SMODS.load_file("jokers/marx.lua"))()
 end
 
 
@@ -85,7 +88,10 @@ SMODS.ObjectType({
         ["j_tbc_catinthehat2003"] = true,
         ["j_tbc_suicide"] = true,
         ["j_tbc_jokest"] = true,
-        ["j_tbc_minosprime"] = true
+        ["j_tbc_minosprime"] = true,
+        ["j_tbc_stupidkid"] = true,
+        ["j_tbc_mysteriouswind"] = true,
+        ["j_tbc_marx"] = true
     },
 })
 
