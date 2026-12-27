@@ -8,7 +8,7 @@ SMODS.Joker{ --Suicide
     loc_txt = {
         ['name'] = 'Suicide',
         ['text'] = {
-            [1] = 'Even when I win I lose. It’ll never be enough.'
+            [1] = 'Buy this ASAP, I promise you aren’t winning this run anyway.'
         },
         ['unlock'] = {
             [1] = 'Unlocked by default.'
