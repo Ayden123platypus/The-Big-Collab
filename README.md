@@ -1,5 +1,5 @@
-# Counts
-- **Jokers**: 6
+# Totals
+- **Jokers**: 8
 
 # Credits
 - Ayden
