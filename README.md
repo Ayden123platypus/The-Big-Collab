@@ -1,5 +1,6 @@
 # Totals
-- **Jokers**: 8
+- **Jokers**: 9
 
 # Credits
-- Ayden
+- Ayden (8 Jokers)
+- Terratral (1 Joker)
